@@ -10,3 +10,7 @@ Abra o arquivo `index.html` no navegador. Nao precisa de servidor web.
 
 <!-- Escreva aqui seu nome completo e sua matricula -->
 Ricardo Ongari Rodrigues
+
+## Dupla
+
+Isabella Macedo Kawecki
